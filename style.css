@@ -1,0 +1,77 @@
+body {
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f0f0f0;
+}
+
+.calculator {
+    width: 300px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+#display {
+    width: 100%;
+    padding: 15px;
+    font-size: 24px;
+    text-align: left;
+    border: none;
+    background-color: #ede8e8;
+    color: #333;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 columns */
+}
+
+.buttons button {
+    padding: 15px;
+    font-size: 20px;
+    border: none;
+    background-color: #fff;
+    color: #333;
+    cursor: pointer;
+    transition: background-color 0.2s ease; /* Smooth hover effect */
+}
+
+.buttons button:hover {
+    background-color: #ddd;
+}
+
+.buttons button:active {
+    background-color: #ccc; /* Visual feedback when clicked */
+}
+
+/* Special styles for the clear button */
+.buttons button:first-child {
+    background-color: #f44336; /* Red */
+    color: white;
+}
+
+.buttons button:first-child:hover {
+    background-color: #d32f2f;
+}
+
+.buttons button:nth-child(2) {
+    background-color: #f44336; /* Red */
+    color: white;
+}
+
+.buttons button:nth-child(2):hover {
+    background-color: #d32f2f;
+}
+
+.buttons button:last-child {
+    background-color: #2196f3; /* Blue */
+    color: white;
+}
+
+.buttons button:last-child:hover {
+    background-color: #1976d2;
+}
